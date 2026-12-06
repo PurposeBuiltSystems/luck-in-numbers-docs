@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-05T15:05:59.223Z",
+  "fetchedAt": "2026-12-06T15:06:31.703Z",
   "powerball": {
-    "estimatedPrize": 95000000,
-    "cashValue": 40000000,
-    "lastUpdated": "2026-12-05T15:05:59.223Z",
+    "estimatedPrize": 110000000,
+    "cashValue": 46300000,
+    "lastUpdated": "2026-12-06T15:06:31.703Z",
     "status": "success (official)"
   },
   "megaMillions": {
     "estimatedPrize": 781000000,
     "cashValue": 328000000,
-    "lastUpdated": "2026-12-05T15:05:59.223Z",
+    "lastUpdated": "2026-12-06T15:06:31.703Z",
     "status": "success (official)"
   }
 }
